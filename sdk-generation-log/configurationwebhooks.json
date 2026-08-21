@@ -1,0 +1,8 @@
+{
+  "service": "configurationwebhooks",
+  "project": "go",
+  "generatedAt": "2026-08-21T14:01:58Z",
+  "openapiCommitSha": "bee086f2cd666ac7cb5b5ba2813a8b5dc943c2d2",
+  "automationCommitSha": "8d09e0f762f7b00c707748d84d0d002964410c0f",
+  "libraryCommitSha": "fed7311e5afd37f60f3bafe22173173164f2f297"
+}
